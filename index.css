@@ -1,0 +1,152 @@
+/* Universal Selector */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Header */
+header{
+    background:#0077cc;
+    color:white;
+    text-align:center;
+    padding:20px;
+    border-bottom:5px solid navy;
+}
+
+/* Navigation */
+nav{
+    background:#222;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+/* Container */
+.container{
+    display:flex;
+    justify-content:space-around;
+    align-items:flex-start;
+    flex-wrap:wrap;
+    padding:20px;
+}
+
+/* Box */
+.box{
+    width:300px;
+    background:white;
+    border:2px solid gray;
+    border-radius:10px;
+    margin:20px;
+    padding:20px;
+    box-shadow:0 0 10px gray;
+    text-align:center;
+    transition:0.5s;
+}
+
+.box:hover{
+    transform:scale(1.05);
+    background:#e8f5ff;
+}
+
+/* Heading */
+h1{
+    text-transform:uppercase;
+    letter-spacing:2px;
+}
+
+h2{
+    color:darkblue;
+    margin-bottom:10px;
+}
+
+/* Paragraph */
+p{
+    font-size:16px;
+    margin-bottom:15px;
+}
+
+/* Image */
+img{
+    width:100%;
+    border-radius:10px;
+    border:2px solid black;
+}
+
+/* List */
+ul{
+    list-style-type:square;
+    text-align:left;
+    margin-left:20px;
+}
+
+/* Button */
+button{
+    background:green;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+    border-radius:5px;
+    font-size:16px;
+}
+
+button:hover{
+    background:red;
+}
+
+/* Footer */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+
+/* Animation */
+@keyframes move{
+    from{
+        transform:translateX(0);
+    }
+    to{
+        transform:translateX(20px);
+    }
+}
+
+button{
+    animation:move 2s infinite alternate;
+}
+
+/* Responsive Design */
+@media screen and (max-width:768px){
+
+.container{
+    flex-direction:column;
+    align-items:center;
+}
+
+.box{
+    width:90%;
+}
+
+}
